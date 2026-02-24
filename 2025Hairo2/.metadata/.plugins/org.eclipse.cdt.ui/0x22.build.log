@@ -1,0 +1,17 @@
+11:59:33 **** Incremental Build of configuration Debug for project 0x22 ****
+make -j14 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F303x8 -c -I../Core/Inc -I../Drivers/STM32F3xx_HAL_Driver/Inc -I../Drivers/STM32F3xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F3xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "0x22.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\busia\STM32Cube\2024Hairo2\0x22\STM32F303K8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="0x22.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 0x22.elf
+ 
+arm-none-eabi-size  0x22.elf 
+arm-none-eabi-objdump -h -S 0x22.elf  > "0x22.list"
+   text	   data	    bss	    dec	    hex	filename
+  44604	    508	   2912	  48024	   bb98	0x22.elf
+Finished building: default.size.stdout
+ 
+Finished building: 0x22.list
+ 
+
+11:59:34 Build Finished. 0 errors, 0 warnings. (took 894ms)
+

@@ -1,0 +1,10 @@
+18:03:32 **** Incremental Build of configuration Debug for project 2024_F303K8_Example ****
+make -j8 all 
+arm-none-eabi-size  2024_F303K8_Example.elf 
+   text	   data	    bss	    dec	    hex	filename
+  44880	    556	   2888	  48324	   bcc4	2024_F303K8_Example.elf
+Finished building: default.size.stdout
+ 
+
+18:03:32 Build Finished. 0 errors, 0 warnings. (took 277ms)
+

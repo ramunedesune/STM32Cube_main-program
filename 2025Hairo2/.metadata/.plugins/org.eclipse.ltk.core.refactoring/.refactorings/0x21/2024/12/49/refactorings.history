@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;0x21/2024_F303K8_Example.ioc&apos; to &apos;0x21.ioc&apos;" description="Rename resource &apos;2024_F303K8_Example.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="2024_F303K8_Example.ioc" name="0x21.ioc" stamp="1733391027229" updateReferences="true"/>
+</session>
